@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 764bf9c57f785724ba57483881f3c752
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - audioClipMorte: {fileID: 8300000, guid: b3ce669946ed17848a42750532d08ef3, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
